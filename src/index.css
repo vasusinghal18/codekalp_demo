@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg:         #000000;
+  --bg2:        #0a0a0f;
+  --bg3:        #0d0d14;
+  --card:       #111118;
+  --card2:      #16161f;
+  --border:     #1e1e2e;
+  --border2:    #2a2a3a;
+  --red:        #ef4444;
+  --red-dim:    rgba(239,68,68,0.12);
+  --purple:     #7c3aed;
+  --purple2:    #6c47ff;
+  --blue:       #3b82f6;
+  --green:      #22c55e;
+  --orange:     #f97316;
+  --white:      #ffffff;
+  --gray:       #9ca3af;
+  --gray2:      #6b7280;
+  --ann-bg:     linear-gradient(90deg, #1e1b4b 0%, #312e81 50%, #1e1b4b 100%);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root { width: 100%; min-height: 100vh; }
+
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+ul { list-style: none; }
+img { display: block; max-width: 100%; }
+
+/* Placeholder utility */
+.image-placeholder {
+  background: #111118;
+  border: 1px dashed #2a2a3a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
